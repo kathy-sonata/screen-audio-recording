@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screen & Audio Recorder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Source Selection View -->
+  <div id="source-view" class="view active">
+    <h1>Screen Recorder</h1>
+    <p class="subtitle">Select a screen or window to record</p>
+    <div id="source-list" class="source-list"></div>
+    <button id="refresh-btn" class="btn btn-secondary">Refresh Sources</button>
+  </div>
+
+  <!-- Recording View -->
+  <div id="record-view" class="view">
+    <div class="preview-container">
+      <video id="preview" autoplay muted></video>
+      <div id="recording-indicator" class="recording-indicator hidden">
+        <span class="rec-dot"></span> REC
+      </div>
+    </div>
+
+    <div id="timer" class="timer">00:00:00</div>
+
+    <div class="controls">
+      <button id="start-btn" class="btn btn-record">
+        <span class="btn-icon">⏺</span> Record
+      </button>
+      <button id="pause-btn" class="btn btn-pause hidden">
+        <span class="btn-icon">⏸</span> Pause
+      </button>
+      <button id="resume-btn" class="btn btn-resume hidden">
+        <span class="btn-icon">▶</span> Resume
+      </button>
+      <button id="stop-btn" class="btn btn-stop hidden">
+        <span class="btn-icon">⏹</span> Stop
+      </button>
+    </div>
+
+    <button id="back-btn" class="btn btn-secondary btn-small">← Pick Different Source</button>
+  </div>
+
+  <!-- Saving View -->
+  <div id="saving-view" class="view">
+    <div class="saving-spinner"></div>
+    <p>Saving recording...</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
